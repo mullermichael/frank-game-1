@@ -28,7 +28,9 @@ window.addEventListener("load", function () {
     }
   }
 
-  class Projectile {}
+  class Projectile {
+    // coming soon
+  }
 
   class Particle {}
 
