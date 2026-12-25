@@ -9,6 +9,7 @@ window.addEventListener("load", function() {
   }
 
   class Projectile {
+    // coming soon
   }
 
   class Particle {
